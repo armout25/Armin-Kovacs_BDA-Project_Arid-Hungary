@@ -1,0 +1,12 @@
+# Versions used for the final run (Google Colab, Python 3, November 2026)
+statsforecast==2.1.1
+mlforecast==1.1.0
+lightgbm==4.6.0
+statsmodels==0.15.0
+pandas==2.2.3
+numpy==2.4.6
+matplotlib
+seaborn
+scikit-learn
+jinja2          # needed for the coloured (styled) result tables
+jupyter
